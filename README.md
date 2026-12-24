@@ -1,0 +1,1 @@
+# Fractal_Fire_Distribution_2026
